@@ -3,3 +3,4 @@
 /plates_raw/
 /vehicles/
 requirements.txt
+.env
